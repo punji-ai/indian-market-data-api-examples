@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.1.0 - 2026-12-14
+
+- Added `examples/bond_lookup_and_issuer.py`: resolve a bond or issuer name
+  to its slug, pull bond detail, issuer mutual fund exposure, and named
+  bank lender exposure - covers the new `/bonds` and `/bond-issuers` API
+  surface.
+- Data-coverage table: added NSDL/CDSL + rating agencies (bond instrument
+  master, public credit ratings).
+- Title/description updated to mention bonds alongside mutual funds and
+  stocks.
+
 ## v1.0.0 - 2026-10-28
 
 Initial release.

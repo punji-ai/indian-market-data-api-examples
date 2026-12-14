@@ -1,9 +1,9 @@
-# Indian Mutual Fund & Stock Market Data API - Python Examples (Punji)
+# Indian Mutual Fund, Stock & Bond Market Data API - Python Examples (Punji)
 
 Python examples for the [Punji Data API](https://punji.ai/developers) - programmatic access
-to Indian mutual fund and stock market data: fund/stock lookup, returns, risk metrics,
-holdings, category leaderboards, AMC/fund-manager info, industry fund-flow data, and
-fund/stock comparison.
+to Indian mutual fund, stock, and bond market data: fund/stock/bond lookup, returns, risk
+metrics, holdings, category leaderboards, AMC/fund-manager info, industry fund-flow data,
+bond/issuer rating and exposure data, and fund/stock comparison.
 
 Full endpoint reference: [punji.ai/llms-api.md](https://punji.ai/llms-api.md) (also readable
 by LLM agents directly) or the human docs at [punji.ai/developers](https://punji.ai/developers).
@@ -45,6 +45,7 @@ Run the curl command above to get a current one - this snapshot ages as the fund
 | AMFI | Every AMFI-registered mutual fund scheme - metadata, NAV, returns | Nightly |
 | NSE | Stock and index data for the liquid, AMFI-relevant universe (not every micro-cap name on the exchange); key benchmarks (Nifty 50, 100, 200, 500, Midcap 50/100, Next 50, Smallcap 100, and TRI variants) | Nightly |
 | BSE | Index data (Sensex, 100, 200, 500, and TRI variants) | Nightly |
+| NSDL/CDSL + rating agencies | Bond instrument master (ISIN, issuer, coupon, maturity, secured/seniority state) and public credit ratings | Nightly |
 
 See [punji.ai/data-sources](https://punji.ai/data-sources) for the full methodology.
 
@@ -77,6 +78,7 @@ cp .env.example .env   # then fill in PUNJI_API_KEY
 | `examples/compare_funds.py` | Compare 2-3 funds in one call: returns, risk, portfolio overlap. |
 | `examples/stock_lookup_and_deals.py` | Resolve a stock name to its slug, then pull recent bulk/block deals. |
 | `examples/industry_flows.py` | Category-level mutual fund flow snapshot for a given month. |
+| `examples/bond_lookup_and_issuer.py` | Resolve a bond or issuer name to its slug, then pull bond detail and issuer-level mutual fund/lender exposure. |
 
 Each script is self-contained - run directly, e.g.:
 
